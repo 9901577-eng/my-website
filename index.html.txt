@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>My Music Diary</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<header>
+
+<h1>♫ My Music Diary ♫</h1>
+
+<p>收藏那些陪我走過日常的旋律</p>
+
+</header>
+
+<div class="container">
+
+<section class="card">
+
+<h2>🎵 最愛歌曲</h2>
+
+<div class="song">
+
+<h3>胡凱兒－菸癮</h3>
+
+<p>
+推薦原因：旋律帶著情緒感，很適合夜晚一個人靜靜聽。
+</p>
+
+<p class="lyric">
+「有些話來不及說，就慢慢變成沉默。」
+</p>
+
+</div>
+
+<div class="song">
+
+<h3>胡凱兒－停靠</h3>
+
+<p>
+推薦原因：疲憊的時候聽，會有被安慰的感覺。
+</p>
+
+<p class="lyric">
+「總會有個地方，讓心暫時停靠。」
+</p>
+
+</div>
+
+<div class="song">
+
+<h3>胡凱兒－如何</h3>
+
+<p>
+推薦原因：歌詞很有故事感，適合安靜時播放。
+</p>
+
+<p class="lyric">
+「把喜歡留在心裡慢慢發酵。」
+</p>
+
+</div>
+
+</section>
+
+<section class="card">
+
+<h2>💭 推薦原因</h2>
+
+<p>
+
+音樂像生活的紀錄。
+
+開心的時候有歌陪伴，
+難過的時候也有旋律接住情緒。
+
+每首喜歡的歌，
+都記錄著某個時間點的自己。
+
+</p>
+
+</section>
+
+<section class="card">
+
+<h2>📻 播放清單 Playlist</h2>
+
+<ul>
+
+<li>🎧 菸癮</li>
+
+<li>🎧 停靠</li>
+
+<li>🎧 如何</li>
+
+<li>🎧 深夜散步歌單</li>
+
+<li>🎧 讀書專注歌單</li>
+
+</ul>
+
+</section>
+
+</div>
+
+<footer>
+
+Made with ♡ Music & Memories
+
+</footer>
+
+</body>
+
+</html>
